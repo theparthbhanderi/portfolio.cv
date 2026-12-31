@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="PB">
+  <rect width="32" height="32" fill="#1F1D1A"/>
+  <text
+    x="15"
+    y="21.5"
+    text-anchor="middle"
+    fill="#EDE8DF"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="13"
+    font-weight="400"
+  >PB</text>
+  <circle cx="26.5" cy="7.5" r="2.4" fill="#C08A2E"/>
+</svg>
